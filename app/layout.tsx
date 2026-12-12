@@ -4,6 +4,7 @@ import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { cn } from "@/lib/utils"
 import Navbar from "@/components/Navbar"
+import Hero from "@/components/Hero"
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-sans" })
 
@@ -36,6 +37,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <Navbar />
+          <Hero />
           {children}
         </ThemeProvider>
       </body>
