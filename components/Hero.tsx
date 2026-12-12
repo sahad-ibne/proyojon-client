@@ -69,20 +69,16 @@ export default function Hero() {
 
   return (
     <section className="relative overflow-hidden border-b bg-background py-16 md:py-24">
-      {/* Clean Subtle Grid */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,hsl(var(--border)/0.35)_1px,transparent_1px),linear-gradient(to_bottom,hsl(var(--border)/0.35)_1px,transparent_1px)] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_20%,#000_55%,transparent_100%)] bg-[size:48px_48px]"
       />
-
-      {/* Soft Glow */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-24 right-1/4 h-72 w-72 rounded-full bg-primary/10 blur-3xl"
       />
 
       <div className="relative container mx-auto grid grid-cols-1 items-center gap-12 px-4 lg:grid-cols-12 lg:gap-10">
-        {/* Left: Focused Headline, Search/AI Bar & CTAs */}
         <div className="space-y-6 lg:col-span-7">
           <Badge
             variant="secondary"
@@ -106,8 +102,6 @@ export default function Hero() {
             Describe your issue or browse verified service cards and connect
             directly.
           </p>
-
-          {/* Clean Input Bar */}
           <form
             onSubmit={handleSubmit}
             className="flex max-w-xl flex-col gap-2 rounded-2xl border bg-card p-2 shadow-sm sm:flex-row sm:items-center"
@@ -129,8 +123,6 @@ export default function Hero() {
               AI Diagnose
             </Button>
           </form>
-
-          {/* Subtle Quick Examples */}
           <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
             <span>Popular:</span>
             {samplePrompts.map((sample) => (
@@ -144,8 +136,6 @@ export default function Hero() {
               </button>
             ))}
           </div>
-
-          {/* Primary Actions */}
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <Button size="lg" asChild className="h-11 px-6">
               <Link
@@ -166,11 +156,8 @@ export default function Hero() {
             </Button>
           </div>
         </div>
-
-        {/* Right: Single Dynamic Card + Clean Step Switcher */}
         <div className="mx-auto w-full max-w-md lg:col-span-5 lg:max-w-none">
           <div className="relative">
-            {/* Subtle Back Card Depth */}
             <div
               aria-hidden="true"
               className="absolute inset-x-4 -bottom-3 h-full rounded-3xl border bg-muted/60"
@@ -208,8 +195,6 @@ export default function Hero() {
               </motion.div>
             </AnimatePresence>
           </div>
-
-          {/* Interactive Step Selector Pills */}
           <div className="mt-6 grid grid-cols-3 gap-2">
             {steps.map((step, index) => {
               const active = index === activeIndex
