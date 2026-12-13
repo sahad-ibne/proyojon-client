@@ -37,9 +37,9 @@ import {
 const navLinks = [
   { name: "Home", href: "/" },
   { name: "Explore Services", href: "/services" },
-  { name: "Categories", href: "/categories" },
+  { name: "Categories", href: "/#categories" },
   { name: "AI Diagnose", href: "/diagnose", isAi: true },
-  { name: "How It Works", href: "/how-it-works" },
+  { name: "How It Works", href: "/#how-it-works" },
 ]
 
 export default function Navbar() {
