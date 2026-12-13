@@ -3,12 +3,6 @@ import { Geist, Geist_Mono } from "next/font/google"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { cn } from "@/lib/utils"
-import Navbar from "@/components/Navbar"
-import Hero from "@/components/Hero"
-import CategoriesGrid from "@/components/CategoriesGrid"
-import HowItWorks from "../components/HowItWorks"
-import TrustSafetyPillars from "@/components/TrustSafetyPillars"
-import StatsTestimonials from "@/components/StatsTestimonials"
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-sans" })
 
@@ -40,12 +34,6 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <Navbar />
-          <Hero />
-          <CategoriesGrid />
-          <HowItWorks />
-          <TrustSafetyPillars />
-          <StatsTestimonials />
           {children}
         </ThemeProvider>
       </body>
