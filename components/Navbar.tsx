@@ -40,6 +40,7 @@ const navLinks = [
   { name: "Categories", href: "/#categories" },
   { name: "AI Diagnose", href: "/diagnose", isAi: true },
   { name: "How It Works", href: "/#how-it-works" },
+  { name: "Reviews", href: "/#reviews" },
 ]
 
 export default function Navbar() {

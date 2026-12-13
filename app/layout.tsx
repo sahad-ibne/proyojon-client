@@ -8,6 +8,7 @@ import Hero from "@/components/Hero"
 import CategoriesGrid from "@/components/CategoriesGrid"
 import HowItWorks from "../components/HowItWorks"
 import TrustSafetyPillars from "@/components/TrustSafetyPillars"
+import StatsTestimonials from "@/components/StatsTestimonials"
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-sans" })
 
@@ -44,6 +45,7 @@ export default function RootLayout({
           <CategoriesGrid />
           <HowItWorks />
           <TrustSafetyPillars />
+          <StatsTestimonials />
           {children}
         </ThemeProvider>
       </body>
