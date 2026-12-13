@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils"
 import Navbar from "@/components/Navbar"
 import Hero from "@/components/Hero"
 import CategoriesGrid from "@/components/CategoriesGrid"
+import HowItWorks from "../components/HowItWorks"
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-sans" })
 
@@ -40,6 +41,7 @@ export default function RootLayout({
           <Navbar />
           <Hero />
           <CategoriesGrid />
+          <HowItWorks />
           {children}
         </ThemeProvider>
       </body>

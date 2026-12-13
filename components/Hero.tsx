@@ -113,7 +113,7 @@ export default function Hero() {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Describe an issue..."
-                className="h-10 border-0 bg-transparent px-0 shadow-none focus-visible:ring-0"
+                className="h-10 border-0 bg-transparent px-3 shadow-none focus-visible:ring-0"
               />
             </div>
             <Button
